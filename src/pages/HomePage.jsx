@@ -1,6 +1,5 @@
 // src/pages/HomePage.jsx
 import MovieRow from '../components/MovieRow';
-
 const HomePage = () => {
   return (
     <div className="space-y-8">

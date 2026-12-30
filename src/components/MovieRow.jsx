@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react';
 import api from '../services/api';
 import MovieCard from './MovieCard';
+import Pagination from './Pagination';
 
 const MovieRow = ({ title, searchTerm }) => {
   const [movies, setMovies] = useState([]);
@@ -40,6 +41,7 @@ const MovieRow = ({ title, searchTerm }) => {
               <MovieCard movie={movie} />
             </div>
           ))}
+        <Pagination />
         </div>
       )}
     </div>
